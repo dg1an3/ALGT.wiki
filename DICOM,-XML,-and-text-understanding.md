@@ -1,0 +1,1 @@
+In order to communicate, we need to be able to get info in to the BD.
