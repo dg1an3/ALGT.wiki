@@ -1,0 +1,1 @@
+Understanding image geometry, and talking about vector geometry
